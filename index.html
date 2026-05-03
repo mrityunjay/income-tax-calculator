@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Income Tax Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Income Tax Calculator</h1>
+    <p class="sub">Estimate tax under the Indian new regime (FY 2024-25).</p>
+
+    <label>Annual taxable income (₹)
+      <input type="number" id="income" value="1200000" min="0" />
+    </label>
+
+    <button id="calc">Calculate</button>
+
+    <div class="result" id="result" hidden>
+      <div><span>Income tax</span><strong id="tax">—</strong></div>
+      <div><span>Health & edu cess (4%)</span><strong id="cess">—</strong></div>
+      <div class="total"><span>Total tax payable</span><strong id="total">—</strong></div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
